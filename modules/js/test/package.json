@@ -3,9 +3,9 @@
   "description": "Tests for opencv js bindings",
   "version": "1.0.1",
   "dependencies": {
-    "ansi-colors": "^4.1.1",
-    "cli-table": "0.3.6",
-    "minimist": "^1.2.0",
+    "ansi-colors": "^4.1.3",
+    "cli-table": "0.3.11",
+    "minimist": "^1.2.8",
     "node-qunit": "latest"
   },
   "devDependencies": {
